@@ -132,7 +132,6 @@ Vietnam's Law on Digital Technology Industry (effective 1 Jan 2026) formally bro
 - [CafeF](https://cafef.vn/) - Leading Vietnamese financial news portal.
 - [VnExpress Business](https://e.vnexpress.net/business) - English-language business and market news.
 - [Vietnam Investment Review](https://vir.com.vn/) - English-language investment and business news.
-- [Nhip Cau Dau Tu](https://nhipcaudautu.vn/) - Investor-focused Vietnamese financial magazine.
 - [NDH Money](https://ndh.vn/) - Vietnamese financial news and analysis.
 
 ## Books & Courses
