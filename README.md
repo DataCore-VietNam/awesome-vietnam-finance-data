@@ -62,7 +62,6 @@ Maintained by [DataCore Vietnam](https://datacore.vn). Contributions welcome - s
 - [pyvietstock](https://github.com/kimnt93/pyvietstock) - Python client for Vietstock Finance data retrieval and analysis.
 - [vntickers](https://github.com/gahoccode/vntickers) - Lightweight package retrieving closing price data from multiple VN market sources.
 - [Vietnam_Stock](https://github.com/Hnam29/Vietnam_Stock) - Efficient library for comprehensive VN stock data using public broker APIs.
-- [vnstock-data-python](https://github.com/vuthanhdatt/vnstock-data-python) - Alternative Python package for accessing Vietnam stock data.
 - [datacore](https://github.com/DataCore-VietNam/datacore-python) - Official DataCore Python SDK.
 
 ## R Packages
