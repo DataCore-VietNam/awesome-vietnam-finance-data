@@ -53,6 +53,7 @@ Maintained by [DataCore Vietnam](https://datacore.vn). Contributions welcome - s
 - [World Bank Open Data - Vietnam](https://data.worldbank.org/country/vietnam) - Development and economic indicators.
 - [Trading Economics Vietnam](https://tradingeconomics.com/vietnam/indicators) - 20M+ macro indicators with Vietnam coverage and forecasts.
 - [ICE / HNX Fixed Income](https://developer.ice.com/fixed-income-data-services/catalog/hanoi-stock-exchange-hnx) - HNX bond data via ICE Developer Portal.
+- [Deepsfinance](https://deepsfinance.com/) - Free P/E history, ROIC, dividends and quarterly results notes.
 
 ## Python Libraries
 
